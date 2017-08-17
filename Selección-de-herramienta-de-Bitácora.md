@@ -10,6 +10,7 @@ Posibles aplicaciones.
 * https://f-droid.org/packages/net.usikkert.kouchat.android/
 * https://github.com/ianmcxa/vortaro
 * https://f-droid.org/wiki/page/org.mcxa.vortaro
+* https://f-droid.org/packages/com.zoffcc.applications.zanavi/ (Opción 02)
 
 # Para la web (NodeJS)
 
