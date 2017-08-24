@@ -1,6 +1,6 @@
 # Selección de herramienta de Bitácora
 
-Se ha seleccionado la herramienta Github para bitácora.
+Se ha seleccionado la herramienta wiki Github para bitácora.
 
 Posibles aplicaciones.
 
@@ -16,3 +16,5 @@ Posibles aplicaciones.
 
 * https://github.com/sqreen/awesome-nodejs-projects
 * https://github.com/TryGhost/Ghost
+
+Los títulos de las siguientes páginas inician con la fecha en la que se realiza la bitácora.
