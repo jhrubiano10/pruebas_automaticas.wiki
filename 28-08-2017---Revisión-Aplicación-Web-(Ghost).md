@@ -2,7 +2,7 @@
 
 ![ghost](http://i.imgur.com/BFBj9xz.png)
 
-Hemos seleccionado la herramienta de creación de Blogs conocida como Ghost, la cual es una alternativa liviana a sitios como Medium.com entre otras.
+Hemos seleccionado la herramienta de creación de Blogs conocida como [Ghost], la cual es una alternativa ligera a sitios como [Medium.com] entre otras.
 
 # Características.
 
@@ -74,4 +74,7 @@ Hemos seleccionado la herramienta de creación de Blogs conocida como Ghost, la 
 
 # Ambiente.
 
-Se ha ejecutado la aplicación en Node versión **7.9** y npm versión **4.2***
+Se ha ejecutado la aplicación en Node versión **7.9** y npm versión **4.2**
+
+[Ghost]:https://github.com/TryGhost/Ghost
+[Medium.com]:https://medium.com/
