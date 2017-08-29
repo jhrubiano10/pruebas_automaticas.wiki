@@ -46,10 +46,10 @@ Hemos seleccionado la herramienta de creación de Blogs conocida como [Ghost], l
 
 1. Se ha descargado Ghost versión 1.6.2: https://github.com/TryGhost/Ghost/releases la versión 1.7.1 presenta dificultades con las plantillas.
 
-2. Una vez descargado el proyecto se ha ejecutado el comando ```npm install```, el cual descarga todas las dependencias/librerías necesarias para la ejecución de la aplicación.
+2. Una vez descargado el proyecto se ha ejecutado el comando ```npm install``` el cual descarga todas las dependencias/librerías necesarias para la ejecución de la aplicación.
 
 3. Se debe realizar la migración de la base de datos, en este caso Ghost en modo desarrollo funciona con SqlLite, para realizar la migración se debe instalar el paquete *knex-migrator* de forma global
-```npm install -g knex-migrator````
+```npm install -g knex-migrator```
 
 4. Se ejecuta el comando ```knex-migrator reset && knex-migrator init```
 
