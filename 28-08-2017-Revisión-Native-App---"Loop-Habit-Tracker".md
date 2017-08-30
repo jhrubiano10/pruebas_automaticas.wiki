@@ -15,7 +15,6 @@ El objetivo de la app es ayudarle a quien la usa a crear y mantener buenos hábi
 Para ello el usuario tiene la siguiente funcionalidad general: 
 
 * Crear un hábito.
-![Crear nuevo hábito](https://github.com/jhrubiano10/pruebas_automaticas/blob/master/images/LoopHabitTracker/Screenshot_FormularioNuevoHabito.jpg )
+![Crear un nuevo hábito](https://github.com/jhrubiano10/pruebas_automaticas/blob/master/images/LoopHabitTracker/Screenshot_FormularioNuevoHabito.jpg)
 * Ver cómo avanza en sus hábitos. 
-![Ver avance en hábitos](https://github.com/jhrubiano10/pruebas_automaticas/blob/master/images/LoopHabitTracker/Screenshot_RevisarElProgreso.jpg)
-
+![Ver Progreso](https://github.com/jhrubiano10/pruebas_automaticas/blob/master/images/LoopHabitTracker/Screenshot_RevisarElProgreso.jpg)
