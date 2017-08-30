@@ -4,18 +4,48 @@ La segunda app nativa para android es [KouChat](http://www.kouchat.net/), que pe
 
 De igual manera que la app nativa Loop Habit Tracker, no requiere conectividad, ya que limita su funcionamiento a una red local. Sin embargo, dada su variada funcionalidad, decidimos continuar con ella para evaluar más adelante su viabilidad como app para realizar pruebas automáticas. 
 
-![KouChat for desktop](https://github.com/jhrubiano10/pruebas_automaticas/blob/master/images/KouChat/kouchat_v1.3.0_main_chat_opensuse_nimbus.png)
+![KouChat Página](https://github.com/jhrubiano10/pruebas_automaticas/blob/master/images/KouChat/KouChat_Presentaci%C3%B3n.JPG)  
+
 ## Funcionalidad
 
-* Group chat with all the connected users.
-* Private chat with any user.
-* Choose your own nick name.
-* Set the topic of the group chat.
-* System tray / notification area support.
-* See who is currently writing.
-* Send and receive files.
-* Use away mode when you don’t want to be disturbed.
-* Choose the color to use for your own messages and info messages.
-* Chat logging.
-* Console mode.
+* Chat en grupo con los usuarios conectados. 
+* Chat privado con un usuario. 
+* Configuración de nombre de usuario.
+* Asignar un tema al grupo de chat. 
+* Ver quién está escribiendo
+* Enviar y recibir archivos. 
+* Establecer el modo "fuera de línea" cuando no se quiera ser interrumpido. 
+* Escoger color para los mensajes (propios o de información). 
+* Histórico de chats.
+* Modo consola.
 * Smileys.
+
+## Plataformas e Instalación 
+
+### Desktop: Windows/Linux/Mac OS X   
+
+Requiere Java 6 o superior.
+Se descarga el KouChat jar de la sección de descargas
+Se ejecuta el jar. No se requiere Instalación. 
+   
+### Móvil: 
+
+Se requiere Android (4.1 o superior). 
+Se instala desde Google Play o F-Droid
+Instalación alterantiva: descargar el apk de KouChat para Android ([sección de descargas](http://www.kouchat.net/downloads/)).  
+
+## Muestra de la Interfaz. 
+
+A continuación se muestran algunos pantallazos por funcionalidad. La descripción completa se encuentra en la [Guía de Usuario](http://www.kouchat.net/help/user-guide/android/). 
+
+### Sala de chat
+
+![KouChat Android](https://github.com/jhrubiano10/pruebas_automaticas/blob/master/images/KouChat/main_chat.png)
+
+### Sala de chat en Desktop
+
+![KouChat for desktop](https://github.com/jhrubiano10/pruebas_automaticas/blob/master/images/KouChat/kouchat_v1.3.0_main_chat_opensuse_nimbus.png)
+
+
+
+
