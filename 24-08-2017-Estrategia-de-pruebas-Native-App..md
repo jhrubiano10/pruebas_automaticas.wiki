@@ -6,7 +6,11 @@
 
 Decisión: 
 
-Olga revisará la documentación de las aplicaciones nativas buscando los casos no funcionales; para el día 25 de Agosto se tendrá un listado de características de la aplicación.
+Olga revisará la documentación de las aplicaciones nativas buscando su funcionalidad y sus características (casos no funcionales); para el día 25 de Agosto se tendrá un listado de características de la aplicación.
+
+Las aplicaciones seleccionadas de la fuente [F-Droid](https://f-droid.org/packages/) son:   
+* [Loop Habit Tracker](https://github.com/iSoron/uhabits/blob/HEAD/README.md#screenshots) 
+* [KouChat](http://www.kouchat.net/) 
 
 ### Contexto
 
