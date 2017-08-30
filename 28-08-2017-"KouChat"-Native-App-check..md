@@ -47,10 +47,22 @@ A continuación se muestran algunos pantallazos por funcionalidad. La descripci�
 ![KouChat for desktop](https://github.com/jhrubiano10/pruebas_automaticas/blob/master/images/KouChat/kouchat_v1.3.0_main_chat_opensuse_nimbus.png)
 
 ### Notificaciones
+
+![KouChat Nofitications](https://github.com/jhrubiano10/pruebas_automaticas/blob/master/images/KouChat/Notifications.png)
+
 ### Configuración
+
+![KouChat Settings](https://github.com/jhrubiano10/pruebas_automaticas/blob/master/images/KouChat/Configuraci%C3%B3n.png)
+
 ### Modo "_No molestar_"
+
+![KouChat FueraDeLínea](https://github.com/jhrubiano10/pruebas_automaticas/blob/master/images/KouChat/modo_fuera_de_l%C3%ADnea.png)
+
 ### Transferencia de archivos
 
-
-
-
+![KouChat Transfer1](https://github.com/jhrubiano10/pruebas_automaticas/blob/master/images/KouChat/File_transfer1.png)
+![KouChat FileTransfer2](https://github.com/jhrubiano10/pruebas_automaticas/blob/master/images/KouChat/File_transfer2.png)
+![KouChat FileTransfer3](https://github.com/jhrubiano10/pruebas_automaticas/blob/master/images/KouChat/File_transfer3.png)
+![KouChat FileTransfer4](https://github.com/jhrubiano10/pruebas_automaticas/blob/master/images/KouChat/File_transfer4.png)
+![KouChat FileTransfer5](https://github.com/jhrubiano10/pruebas_automaticas/blob/master/images/KouChat/File_transfer5.png)
+![KouChat FileTransfer6](https://github.com/jhrubiano10/pruebas_automaticas/blob/master/images/KouChat/File_transfer6.png)
