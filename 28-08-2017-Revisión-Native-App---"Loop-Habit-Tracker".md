@@ -6,15 +6,14 @@ No obstante, al realizar pruebas exploratorias descubrimos que se ejecuta en for
 
 A continuación se resume en imágenes la funcionalidad. 
 
-![LoopHabitTracker ScreenShots](https://github.com/jhrubiano10/pruebas_automaticas/blob/master/images/LoopHabitTracker/Screenshot_PantallaGeneral.jpg)
-
+![ScreenShots](https://github.com/jhrubiano10/pruebas_automaticas/blob/master/images/LoopHabitTracker/Screenshots.JPG?raw=true)
 ## Funcionalidad
 
 El objetivo de la app es ayudarle a quien la usa a crear y mantener buenos hábitos de vida. 
 
 Para ello el usuario tiene la siguiente funcionalidad general: 
 
-* Crear un hábito.
+* Crear un hábito.  
 ![Crear un nuevo hábito](https://github.com/jhrubiano10/pruebas_automaticas/blob/master/images/LoopHabitTracker/Screenshot_FormularioNuevoHabito.jpg)
-* Ver cómo avanza en sus hábitos. 
+* Ver cómo avanza en sus hábitos.   
 ![Ver Progreso](https://github.com/jhrubiano10/pruebas_automaticas/blob/master/images/LoopHabitTracker/Screenshot_RevisarElProgreso.jpg)
