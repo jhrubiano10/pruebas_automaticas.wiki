@@ -46,6 +46,11 @@ A continuación se muestran algunos pantallazos por funcionalidad. La descripci�
 
 ![KouChat for desktop](https://github.com/jhrubiano10/pruebas_automaticas/blob/master/images/KouChat/kouchat_v1.3.0_main_chat_opensuse_nimbus.png)
 
+### Notificaciones
+### Configuración
+### Modo "_No molestar_"
+### Transferencia de archivos
+
 
 
 
