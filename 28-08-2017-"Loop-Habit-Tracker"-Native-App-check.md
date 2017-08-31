@@ -4,6 +4,10 @@ Una de las dos app nativas para android es [Loop Habit Tracker](https://github.c
 
 No obstante, al realizar pruebas exploratorias descubrimos que se ejecuta en forma local, sin dependencia de conectividad una vez instalada y que por lo tanto no es posible realizar pruebas de sistema de desempeño, concurrencia o seguridad. Por esta razón, analizaremos otra app para pruebas. 
 
+## **Actualización 30/08/2017**
+
+Después de conocer las técnicas a dispositivos móviles, en una primera fase haremos uso de esta app.
+
 A continuación se resume en imágenes la funcionalidad. 
 
 ![ScreenShots](https://github.com/jhrubiano10/pruebas_automaticas/blob/master/images/LoopHabitTracker/Screenshots.JPG?raw=true)
