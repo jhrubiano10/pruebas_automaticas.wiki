@@ -1,27 +1,25 @@
 # Android App "AntennaPod"
 
-Dado que una de las app nativas seleccionadas anteriormente no es funcional, seleccionamos en reemplazo la app android [AntennaPod], la cual ofrece una funcionalidad sencilla pero conecta con enlaces externos sobre internet.  
+Dado que una de las app nativas seleccionadas anteriormente no es funcional, seleccionamos en reemplazo la app android [AntennaPod], cuya funcionalidad aunque sencilla, requiere conexión a enlaces externos sobre Internet.  
 
-[en construcción x @olvegam]
+![AntennaPodGooglePlay](https://github.com/jhrubiano10/pruebas_automaticas/blob/master/images/AntennaPod/Wiki/PresentaWiki.JPG)
 
-No obstante, al realizar pruebas exploratorias descubrimos que se ejecuta en forma local, sin dependencia de conectividad una vez instalada y que por lo tanto no es posible realizar pruebas de sistema de desempeño, concurrencia o seguridad. Por esta razón, analizaremos otra app para pruebas. 
-
-## **Actualización 30/08/2017**
-
-Después de conocer las técnicas a dispositivos móviles, en una primera fase haremos uso de esta app.
-
-A continuación se resume en imágenes la funcionalidad. 
-
-![ScreenShots](https://github.com/jhrubiano10/pruebas_automaticas/blob/master/images/LoopHabitTracker/Screenshots.JPG?raw=true)
 ## Funcionalidad
 
-El objetivo de la app es ayudarle a quien la usa a crear y mantener buenos hábitos de vida. 
+Los creadores prometen que el app es un "_Administrador y reproductor de podcast que le ofrece acceso a millones de podcast (libres o pagos), desde podcast independientes a grandes casas de comunicación como BBC, NPR y CNN. Agregue, importe y exporte sus publicaciones sin complicaciones usando la base de datos de iTunes, gPodder, archivos OPML o URL simples de RSS. Ahorre esfuerzo, batería y datos en el móvil con los controles de automatización para la descarga de los episodios (especifique veces, intervalos y redes WiFi) y el borrado de los mismos (basado en su configuración). Lo más importante: Descargue, revise o ponga en cola episodios para disfrutarlos en la forma en que prefiera, con velocidad ajustable, soporte a capítulos y temporizador para dormirlo_". 
 
-Para ello el usuario tiene la siguiente funcionalidad general: 
+Algunos pantallazos: 
 
-* Crear un hábito.  
-![Crear un nuevo hábito](https://github.com/jhrubiano10/pruebas_automaticas/blob/master/images/LoopHabitTracker/Screenshot_FormularioNuevoHabito.jpg)
-* Ver cómo avanza en sus hábitos.   
-![Ver Progreso](https://github.com/jhrubiano10/pruebas_automaticas/blob/master/images/LoopHabitTracker/Screenshot_RevisarElProgreso.jpg)
+## * Ver resumen de los Podcast suscritos.  
+![VerPodcast](https://github.com/jhrubiano10/pruebas_automaticas/blob/master/images/AntennaPod/Wiki/PantallaPPal.jpg)
+
+## * Filtrar episodios a ver.   
+![Filtro](https://github.com/jhrubiano10/pruebas_automaticas/blob/master/images/AntennaPod/Wiki/Filtros.jpg)
+
+## * Ver un episodio.   
+![VerEpisodio](https://github.com/jhrubiano10/pruebas_automaticas/blob/master/images/AntennaPod/Wiki/ViewEpisode.jpg)
+
+## * Configurar un Podcast.   
+![ConfigurarAntennaPod](https://github.com/jhrubiano10/pruebas_automaticas/blob/master/images/AntennaPod/Wiki/Configuraci%C3%B3nPod.jpg)
 
 [AntennaPod]:https://f-droid.org/packages/de.danoeh.antennapod/
