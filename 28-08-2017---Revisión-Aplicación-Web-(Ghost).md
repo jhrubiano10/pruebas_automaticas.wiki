@@ -78,14 +78,12 @@ Es posible hacer la instalación de Ghost a través de Docker, siguiente los sig
 ### Siendo:
 
 * ```ghost``` la imagen de la aplicación.
-* ```--rm``` flag para indicarle a docker que una vez termine de ejecutar la aplicación, se elimine el contenedor (la imagen persiste)
 * ```-p``` indica el puerto donde escuchará la aplicación, siendo el primero el puerto de la máquina host y el segundo el del contenedor, la siguiente ejecución también es válida cambiando el puerto del host ```docker run -p 3001:2368 ghost``` en este caso el acceso sería a través de http://localhost:3001
 
 ### Consideraciones:
 
 * Los datos generados al iniciar el contenedor serán eliminados una vez se terminé la ejecución de la aplicación, si se desean persistir deberá asociar un [volumen]
-* Una vez se termina la ejecución del contenedor este se eliminará, debido al flag ```--rm``` pero la imagen persistirá, puede consultarse las imágenes existentes a través del comando ```docker images``` si se desea borrar la imagen es posible a través del comando ```docker rmi ghost``` Es posible ver los contenedores que están en ejecución a través de ```docker ps``` y los que estuvieron en ejecución a través de ```docker ps -a```
-
+* Puede consultar las imágenes existentes a través del comando ```docker images``` si se desea borrar la imagen es posible a través del comando ```docker rmi ghost``` Es posible ver los contenedores que están en ejecución a través de ```docker ps``` y los que estuvieron en ejecución a través de ```docker ps -a```
 
 # Tecnología.
 
